@@ -1,0 +1,5 @@
+node_modules/
+captures/
+*.zip
+.DS_Store
+.claude/

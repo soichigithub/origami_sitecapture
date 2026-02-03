@@ -1,0 +1,20 @@
+{
+  "name": "site-capture",
+  "version": "1.0.0",
+  "description": "Web site screenshot capture tool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "capture": "node capture.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "express": "^4.21.2",
+    "playwright": "^1.58.1",
+    "uuid": "^11.0.5"
+  }
+}
